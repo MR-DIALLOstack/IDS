@@ -1,0 +1,56 @@
+# Données lourdes (à ne pas versionner)
+data/raw/
+data/processed/
+*.csv
+*.pcap
+*.pcapng
+
+# Modèles entraînés
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+models/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Django
+*.sqlite3
+staticfiles/
+media/
+
+# Node
+node_modules/
+npm-debug.log*
